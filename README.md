@@ -1,4 +1,4 @@
-### Vasyl Posmit — Full-Stack AI Engineer
+### Vasyl Posmitny — Full-Stack AI Engineer
 
 TypeScript · React · Node · Python. Based in Madeira, Portugal; working remotely.
 
